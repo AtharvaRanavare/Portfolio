@@ -11,3 +11,33 @@ font-family: 'Segoe UI', sans-serif;
 background-color: #0f172a;
 color: #ffffff;
 }
+
+/* NAVBAR */
+
+.navbar {
+    background-color: #0f172a;
+    padding: 18px 0;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+    font-size: 25px;
+    color: white;
+}
+
+.navbar-brand span {
+    color: #38bdf8;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #38bdf8 !important;
+}
+
