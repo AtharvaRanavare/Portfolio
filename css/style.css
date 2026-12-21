@@ -201,3 +201,43 @@ color: #ffffff;
     color: #94a3b8;
     line-height: 1.7;
 }
+
+/* FOOTER */
+
+.footer {
+    background-color: #0b1120;
+    padding: 45px 0 20px;
+}
+
+.footer h4 {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.footer p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.footer-social {
+    margin: 20px 0;
+}
+
+.footer-social a {
+    color: #cbd5e1;
+    font-size: 23px;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #38bdf8;
+}
+
+.footer hr {
+    border-color: #334155;
+}
+
+.copyright {
+    font-size: 14px;
+}
