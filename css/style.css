@@ -241,3 +241,55 @@ color: #ffffff;
 .copyright {
     font-size: 14px;
 }
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-content {
+        margin-bottom: 60px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+    .profile-image-container {
+        width: 250px;
+        height: 250px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content h3 {
+        font-size: 19px;
+    }
+
+    .hero-buttons .btn {
+        margin: 7px 3px;
+    }
+
+    .profile-image-container {
+        width: 210px;
+        height: 210px;
+    }
+
+    .intro-section h2 {
+        font-size: 28px;
+    }
+
+}
