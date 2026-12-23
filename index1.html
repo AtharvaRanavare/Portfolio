@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio showcasing profile, education, skills, projects and contact information.">
+    <title>Virat Kohli | Portfolio</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- One shared stylesheet -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+    <!-- SINGLE SHARED NAVIGATION -->
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">MyPortfolio<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HOME / HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-7 hero-content">
+                        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+                        <h1>Hi, I'm <span>Virat Kohli</span></h1>
+                        <h2 class="hero-role">Computer Science Engineering Student</h2>
+                        <p class="hero-description">
+                            I am a passionate Computer Science student interested in software
+                            development, web technologies and problem-solving. I enjoy learning
+                            new technologies and building projects that help me improve my
+                            technical skills.
+                        </p>
+
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary-custom">View My Projects</a>
+                            <a href="#contact" class="btn btn-outline-custom">Contact Me</a>
+                        </div>
+
+                        <div class="home-social-links" aria-label="Social media links">
+                            <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="bi bi-github"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="mailto:yourmail@example.com" aria-label="Email">
+                                <i class="bi bi-envelope-fill"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 text-center">
+                        <div class="profile-image-container">
+                            <img src="images/virat.png" alt="Profile of Virat Kohli" class="profile-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOME INTRODUCTION -->
+        <section class="intro-section">
+            <div class="container text-center">
+                <p class="section-kicker">GET TO KNOW ME</p>
+                <h2 class="section-title">Turning Ideas Into Reality</h2>
+                <p class="intro-description">
+                    I believe in continuous learning and practical experience. My goal is to
+                    develop useful applications, improve my programming knowledge and grow as
+                    a software developer.
+                </p>
+
+                <div class="row g-4 mt-4">
+                    <div class="col-md-4">
+                        <article class="info-card">
+                            <i class="bi bi-code-slash"></i>
+                            <h3>Development</h3>
+                            <p>Interested in developing responsive websites and software applications.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="info-card">
+                            <i class="bi bi-lightbulb"></i>
+                            <h3>Problem Solving</h3>
+                            <p>Enjoy solving programming problems and learning new technical concepts.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="info-card">
+                            <i class="bi bi-graph-up-arrow"></i>
+                            <h3>Continuous Learning</h3>
+                            <p>Always exploring new technologies and improving my development skills.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION (integrated from about.html) -->
+        <section id="about" class="about-section section-padding">
+            <div class="about-hero">
+                <div class="container about-hero-layout">
+                    <div>
+                        <p class="about-eyebrow"><i class="bi bi-stars"></i> ABOUT ME</p>
+                        <h2>More About <span>Me</span></h2>
+                        <p class="about-lead">Computer Science Engineering Student &amp; Aspiring Developer</p>
+                        <p class="about-hero-copy">
+                            Building thoughtful digital experiences, one line of code at a time.
+                        </p>
+                        <a class="btn btn-primary-custom" href="#about-introduction">
+                            Explore my profile <i class="bi bi-arrow-down"></i>
+                        </a>
+                    </div>
+                    <div class="about-portrait" aria-label="Developer initials illustration">
+                        <div class="about-orbit"></div>
+                        <div class="about-monogram">VK</div>
+                        <span class="about-satellite satellite-one"><i class="bi bi-code-slash"></i></span>
+                        <span class="about-satellite satellite-two"><i class="bi bi-mortarboard"></i></span>
+                        <span class="about-satellite satellite-three"><i class="bi bi-braces"></i></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container about-content" id="about-introduction">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <article class="content-panel h-100">
+                            <div class="section-heading">
+                                <span class="section-icon"><i class="bi bi-person"></i></span>
+                                <div><small>PROFILE</small><h3>Personal Introduction</h3></div>
+                            </div>
+                            <p>
+                                Hello! I'm Virat Kohli, a Computer Science Engineering student
+                                passionate about programming, web development and building
+                                practical software solutions.
+                            </p>
+                            <p>
+                                I enjoy learning new technologies, applying my knowledge through
+                                hands-on projects and collaborating with others to create useful
+                                applications.
+                            </p>
+                            <div class="about-tags">
+                                <span>Programming</span><span>Web Development</span><span>Problem Solving</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <article class="content-panel h-100">
+                            <div class="section-heading">
+                                <span class="section-icon"><i class="bi bi-mortarboard"></i></span>
+                                <div><small>ACADEMIC BACKGROUND</small><h3>Education Journey</h3></div>
+                            </div>
+                            <div class="education-timeline">
+                                <div class="education-entry">
+                                    <span class="education-year">2026</span>
+                                    <h4>B.E. / B.Tech. in Computer Engineering</h4>
+                                    <p>[Add your college name]</p>
+                                    <p class="muted-text">[Add your university name]</p>
+                                </div>
+                                <div class="education-entry">
+                                    <span class="education-year">Previous</span>
+                                    <h4>Higher Secondary / Diploma</h4>
+                                    <p>[Add your qualification and institute]</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12">
+                        <article class="objective-panel">
+                            <div class="section-heading">
+                                <span class="section-icon"><i class="bi bi-bullseye"></i></span>
+                                <div><small>MY DIRECTION</small><h3>Career Objective</h3></div>
+                            </div>
+                            <p>
+                                To build a career in software development, applying my programming
+                                knowledge to create innovative, user-friendly applications while
+                                continuing to learn and grow with a collaborative team.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12">
+                        <article class="content-panel">
+                            <div class="section-heading">
+                                <span class="section-icon"><i class="bi bi-stars"></i></span>
+                                <div><small>EXPLORING</small><h3>Technical Interests</h3></div>
+                            </div>
+                            <div class="interest-grid">
+                                <div><i class="bi bi-filetype-py"></i>Python</div>
+                                <div><i class="bi bi-globe"></i>Web Development</div>
+                                <div><i class="bi bi-bar-chart"></i>Data Science</div>
+                                <div><i class="bi bi-puzzle"></i>Problem Solving</div>
+                                <div><i class="bi bi-cpu"></i>Artificial Intelligence</div>
+                                <div><i class="bi bi-book"></i>Continuous Learning</div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION (integrated from skills.html) -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-intro text-center">
+                    <p class="section-kicker">WHAT I KNOW</p>
+                    <h2 class="section-title">My Skills</h2>
+                    <p class="section-description">My technical knowledge and professional abilities.</p>
+                </div>
+
+                <h3 class="skills-subtitle">Programming Languages</h3>
+                <div class="row g-4">
+                    <div class="col-6 col-lg-3">
+                        <article class="skill-card"><i class="bi bi-filetype-py"></i><h4>Python</h4><p>Programming and scripting</p></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="skill-card"><i class="bi bi-cup-hot"></i><h4>Java</h4><p>Object-oriented programming</p></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="skill-card"><i class="bi bi-code"></i><h4>PHP</h4><p>Server-side programming</p></article>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <article class="skill-card"><i class="bi bi-braces"></i><h4>JavaScript</h4><p>Web interactivity</p></article>
+                    </div>
+                </div>
+
+                <div class="technical-skills-panel mt-5">
+                    <h3 class="skills-subtitle">Technical Skills</h3>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="skill-progress-card">
+                                <h4>HTML5 <span>90%</span></h4>
+                                <div class="progress" role="progressbar" aria-label="HTML5 skill level" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-card">
+                                <h4>CSS3 <span>85%</span></h4>
+                                <div class="progress" role="progressbar" aria-label="CSS3 skill level" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-card">
+                                <h4>Bootstrap 5 <span>80%</span></h4>
+                                <div class="progress" role="progressbar" aria-label="Bootstrap skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="skill-progress-card">
+                                <h4>Python <span>75%</span></h4>
+                                <div class="progress" role="progressbar" aria-label="Python skill level" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-card">
+                                <h4>Java <span>70%</span></h4>
+                                <div class="progress" role="progressbar" aria-label="Java skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-progress-card">
+                                <h4>Git &amp; GitHub <span>80%</span></h4>
+                                <div class="progress" role="progressbar" aria-label="Git and GitHub skill level" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION (Member 4 task, integrated into the same page) -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-intro text-center">
+                    <p class="section-kicker">MY WORK</p>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-description">
+                        A selection of projects that demonstrate my learning and practical skills.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="project-card">
+                            <div class="project-icon"><i class="bi bi-window"></i></div>
+                            <p class="project-number">PROJECT 01</p>
+                            <h3>Personal Portfolio Website</h3>
+                            <p class="project-description">
+                                A responsive personal website to present a profile, education,
+                                technical skills, projects and contact information in one place.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML5</span><span>CSS3</span><span>Bootstrap</span>
+                            </div>
+                            <a class="project-link" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">
+                                View on GitHub <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="project-card">
+                            <div class="project-icon"><i class="bi bi-mortarboard"></i></div>
+                            <p class="project-number">PROJECT 02</p>
+                            <h3>Student Management System</h3>
+                            <p class="project-description">
+                                A sample application concept for organizing student profiles,
+                                academic records and other student-related information.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                            </div>
+                            <a class="project-link" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">
+                                View on GitHub <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="project-card">
+                            <div class="project-icon"><i class="bi bi-cart3"></i></div>
+                            <p class="project-number">PROJECT 03</p>
+                            <h3>Online Shopping Website</h3>
+                            <p class="project-description">
+                                A sample storefront interface for browsing product categories
+                                and viewing product information through a clean layout.
+                            </p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>Bootstrap</span>
+                            </div>
+                            <a class="project-link" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">
+                                View on GitHub <i class="bi bi-arrow-up-right"></i>
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION (integrated from contact.html) -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-intro text-center">
+                    <p class="section-kicker">LET'S CONNECT</p>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-description">Have a question or want to work together? Send me a message.</p>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-md-5">
+                        <div class="contact-details-card h-100">
+                            <h3>Contact Information</h3>
+                            <p class="contact-intro">Feel free to reach out through the details below.</p>
+
+                            <div class="contact-detail">
+                                <i class="bi bi-envelope"></i>
+                                <div><strong>Email</strong><a href="mailto:your-portfolio@gmail.com">your-portfolio@gmail.com</a></div>
+                            </div>
+                            <div class="contact-detail">
+                                <i class="bi bi-telephone"></i>
+                                <div><strong>Phone</strong><span>+91 XXXXX XXXXX</span></div>
+                            </div>
+                            <div class="contact-detail">
+                                <i class="bi bi-geo-alt"></i>
+                                <div><strong>Location</strong><span>Your City, India</span></div>
+                            </div>
+
+                            <h4 class="connect-heading">Connect With Me</h4>
+                            <div class="contact-social-links">
+                                <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-github"></i> GitHub
+                                </a>
+                                <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener noreferrer">
+                                    <i class="bi bi-linkedin"></i> LinkedIn
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-7">
+                        <div class="contact-form-card">
+                            <h3>Send a Message</h3>
+                            <!-- Front-end form only: connect a backend or form service to receive submissions. -->
+                            <form action="mailto:yourmail@example.com" method="post" enctype="text/plain">
+                                <div class="mb-3">
+                                    <label for="contactName" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="contactName" name="Name"
+                                           placeholder="Enter your name" autocomplete="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contactEmail" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="contactEmail" name="Email"
+                                           placeholder="Enter your email" autocomplete="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contactSubject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="contactSubject" name="Subject"
+                                           placeholder="Enter subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="contactMessage" class="form-label">Message</label>
+                                    <textarea class="form-control" id="contactMessage" name="Message" rows="5"
+                                              placeholder="Write your message" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom">Send Message</button>
+                            </form>
+                            <p class="form-note">This demo form opens your default email application. A backend or form service is needed for direct website submissions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- SINGLE SHARED FOOTER -->
+    <footer class="site-footer">
+        <div class="container text-center">
+            <h2>Virat Kohli</h2>
+            <p>Building skills today for a better tomorrow.</p>
+            <div class="footer-social-links">
+                <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="mailto:yourmail@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+            </div>
+            <hr>
+            <p class="copyright">&copy; 2026 Virat Kohli. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
