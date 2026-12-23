@@ -42,36 +42,6 @@ Portfolio/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
-
-Follow these steps to run the project locally.
-
-**Step 1: Clone the repository**
-
-```bash
-git clone <repository-url>
-```
-
-**Step 2: Navigate to the project directory**
-
-```bash
-cd Portfolio
-```
-
-**Step 3: Open the project in VS Code**
-
-```bash
-code .
-```
-
-**Step 4: Run the website**
-
-- Open `index.html` in VS Code.
-- Right-click and select **Open with Live Server**.
-- The website will open in your default browser.
-
-Alternatively, double-click `index.html` to open it directly in a browser.
-
 ## 👥 Team Members
 
 This project was developed collaboratively by five members.
@@ -79,10 +49,10 @@ This project was developed collaboratively by five members.
 | Sr. No. | Team Member | Responsibility |
 |---|---|---|
 | 1 | Digvijay Ranavare | Project Leader and Integration |
-| 2 | Member 2 | About Section |
-| 3 | Member 3 | Skills Section |
-| 4 | Member 4 | Projects Section |
-| 5 | Member 5 | Contact Section |
+| 2 | Aditi Lagad | About Section |
+| 3 | Hasin | Skills Section |
+| 4 | Shravni Gaikar | Projects Section |
+| 5 | Yogesh Shete | Contact Section |
 
 ## 🔄 GitHub Collaboration Workflow
 
@@ -99,33 +69,6 @@ The project follows a collaborative GitHub workflow.
 9. Approved Pull Requests are merged into the `main` branch.
 10. All sections are integrated into the final website.
 
-### Git Commands Used
-
-```bash
-# Clone repository
-git clone <repository-url>
-
-# Create a new branch
-git checkout -b feature-branch
-
-# Check current branch
-git branch
-
-# Stage changes
-git add .
-
-# Commit changes
-git commit -m "Add portfolio section"
-
-# Push branch to GitHub
-git push origin feature-branch
-
-# Switch to main branch
-git checkout main
-
-# Pull latest changes
-git pull origin main
-```
 
 ## 🎯 Project Objectives
 
